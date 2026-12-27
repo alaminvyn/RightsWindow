@@ -20,7 +20,7 @@ On success, `grant_id` identifies the newly appended grant. For `DUPLICATE` or `
 
 All four transactions below finalized. See the [verification evidence](VERIFICATION_EVIDENCE.md) for the deployed address, receipts, fee quotes, and finalized snapshots.
 
-Use stable Studionet, chain ID 61999, at `https://studio.genlayer.com/api`. Use one approved issuer account. Confirm FitAlloc has no signing session in progress before accessing the signer. Submit the transactions sequentially. These asset and grantee values are demo identifiers. No transfers to the grantees are required.
+Use stable Studionet, chain ID 61999, at `https://studio.genlayer.com/api`. Use one approved issuer account. Submit the transactions sequentially. These asset and grantee values are demo identifiers. No transfers to the grantees are required.
 
 - Asset ID `abababababababababababababababababababababababababababababababab`
 - Grantee A `0x1111111111111111111111111111111111111111`
